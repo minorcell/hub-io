@@ -2,6 +2,8 @@
 
 Hub-IO is a Next.js application for generating stable contributor SVG links for public GitHub repositories.
 
+> Project overview & engineering notes: [minorcell.dev/projects/hub-io](https://minorcell.dev/projects/hub-io)
+
 The flow is simple:
 
 1. Enter `owner/repo`
